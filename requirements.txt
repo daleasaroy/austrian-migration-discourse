@@ -1,0 +1,12 @@
+pandas
+numpy
+pypdf
+torch
+transformers
+scikit-learn
+spacy
+scipy
+networkx
+matplotlib
+seaborn
+openpyxl
