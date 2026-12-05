@@ -1,0 +1,25 @@
+# Raw and licensed data (APA articles)
+data/
+Source/
+*.pdf
+!docs/*.pdf
+
+# Generated outputs
+Analysis_Outputs/
+a_little_pilot_output/
+*.pkl
+*.xlsx
+*.png
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Editor and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
