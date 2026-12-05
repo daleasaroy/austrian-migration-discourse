@@ -73,8 +73,3 @@ The first script downloads the XLM-RoBERTa model on first use and runs faster on
 - Commit with a short, clear message, push the branch, and open a pull request on GitHub.
 - Another team member reviews and merges it.
 - Never commit raw data, `.pkl` files, or output files.
-
-## Contributions by section
-
-- **Dale Asa Roy:** abstract, introduction, literature review, methodology (semantic network analysis), timeline, limitations
-- **Gleb Trufanov:** pilot study (case proposition), methodology
